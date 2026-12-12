@@ -1,0 +1,22 @@
+/build/
+/coverage.out
+/.env*
+*.key
+*.pem
+*.token
+*.p12
+*.pfx
+*.log
+/config.json
+/credentials/
+
+# Local build and runtime artifacts
+/build/
+/dist/
+/credentials/
+/config.json
+*.key
+*.token
+.env
+.env.*
+__pycache__/

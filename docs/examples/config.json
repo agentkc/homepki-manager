@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "targets": [
+    {
+      "id": "example-web",
+      "name": "Example web service",
+      "enabled": false,
+      "hostname": "web.example.test",
+      "port": 443,
+      "provider": "inventory",
+      "renew_before_hours": 720
+    }
+  ]
+}
